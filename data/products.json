@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "name": "AeroBeat Wireless Headphones",
+    "category": "Electronics",
+    "price": 2499,
+    "oldPrice": 3299,
+    "rating": 4.7,
+    "stock": 18,
+    "emoji": "\ud83c\udfa7",
+    "description": "Immersive sound, soft ear cushions and long battery life for everyday listening."
+  },
+  {
+    "id": 2,
+    "name": "PulseFit Smart Watch",
+    "category": "Electronics",
+    "price": 3199,
+    "oldPrice": 3999,
+    "rating": 4.5,
+    "stock": 12,
+    "emoji": "\u231a",
+    "description": "Track your activity, check notifications and stay on top of your daily goals."
+  },
+  {
+    "id": 3,
+    "name": "UrbanFlex Backpack",
+    "category": "Lifestyle",
+    "price": 1299,
+    "oldPrice": 1699,
+    "rating": 4.6,
+    "stock": 25,
+    "emoji": "\ud83c\udf92",
+    "description": "A lightweight everyday backpack with organized storage for work and college."
+  },
+  {
+    "id": 4,
+    "name": "GlowDesk LED Lamp",
+    "category": "Home",
+    "price": 899,
+    "oldPrice": 1199,
+    "rating": 4.4,
+    "stock": 30,
+    "emoji": "\ud83d\udca1",
+    "description": "A modern adjustable desk lamp for focused study and comfortable reading."
+  },
+  {
+    "id": 5,
+    "name": "CloudSoft Sneakers",
+    "category": "Fashion",
+    "price": 1899,
+    "oldPrice": 2399,
+    "rating": 4.3,
+    "stock": 15,
+    "emoji": "\ud83d\udc5f",
+    "description": "Comfortable casual sneakers designed for all-day movement."
+  },
+  {
+    "id": 6,
+    "name": "BrewMate Travel Mug",
+    "category": "Home",
+    "price": 599,
+    "oldPrice": 799,
+    "rating": 4.2,
+    "stock": 40,
+    "emoji": "\u2615",
+    "description": "A reusable insulated travel mug to keep your favourite drink close."
+  }
+]

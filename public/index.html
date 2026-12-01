@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CartNova - discover everyday essentials at great prices.">
+  <title>CartNova | Shop smarter</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">Free delivery on orders above ₹1,999 · Easy 7-day returns</div>
+  <header class="header">
+    <a class="brand" href="#"><span class="brand-mark">C</span> cartnova<span class="dot">.</span></a>
+    <div class="search-wrap"><span>⌕</span><input id="search" placeholder="Search products..." aria-label="Search products"></div>
+    <nav><button class="nav-btn" id="accountBtn">Sign in</button><button class="cart-btn" id="cartBtn">Bag <span id="cartCount">0</span></button></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy"><span class="eyebrow">THE EVERYDAY EDIT</span><h1>Good finds.<br><em>Better living.</em></h1><p>Thoughtful picks for your everyday routine. Discover something you’ll love.</p><a href="#products" class="primary-link">Explore collection <span>↗</span></a></div>
+      <div class="hero-art"><div class="art-circle"></div><div class="floating-card card-one">✦ &nbsp; Curated for you</div><div class="hero-emoji">🛍️</div><div class="floating-card card-two">New season<br><strong>New favourites</strong></div></div>
+    </section>
+    <section class="section" id="products">
+      <div class="section-heading"><div><span class="eyebrow">OUR COLLECTION</span><h2>Popular right now</h2></div><div class="filters" id="filters"><button class="filter active" data-category="All">All</button><button class="filter" data-category="Electronics">Tech</button><button class="filter" data-category="Lifestyle">Lifestyle</button><button class="filter" data-category="Home">Home</button><button class="filter" data-category="Fashion">Fashion</button></div></div>
+      <div class="product-grid" id="productGrid"><div class="loading">Loading collection...</div></div>
+    </section>
+    <section class="benefits"><div><span>✦</span><strong>Curated quality</strong><small>Useful things, picked well</small></div><div><span>↗</span><strong>Quick delivery</strong><small>At your doorstep, faster</small></div><div><span>♡</span><strong>Easy returns</strong><small>Shop with peace of mind</small></div></section>
+  </main>
+  <footer><a class="brand" href="#"><span class="brand-mark">C</span> cartnova<span class="dot">.</span></a><p>Everyday essentials, thoughtfully selected.</p><small>© 2026 CartNova. Educational project demo.</small></footer>
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="cartDrawer"><div class="drawer-head"><div><span class="eyebrow">YOUR SELECTION</span><h2>Your bag</h2></div><button class="icon-btn" data-close>×</button></div><div id="cartItems" class="cart-items"></div><div class="cart-bottom"><div class="total-line"><span>Subtotal</span><strong id="cartTotal">₹0</strong></div><button class="primary-btn full" id="checkoutBtn">Continue to checkout</button><small>Shipping and taxes calculated at checkout.</small></div></aside>
+  <div class="modal" id="authModal"><button class="icon-btn modal-close" data-close>×</button><span class="eyebrow">WELCOME TO CARTNOVA</span><h2 id="authTitle">Sign in</h2><form id="authForm"><div id="nameField" class="field hidden"><label>Full name</label><input name="name" placeholder="Your name"></div><div class="field"><label>Email address</label><input name="email" type="email" required placeholder="you@example.com"></div><div class="field"><label>Password</label><input name="password" type="password" required minlength="6" placeholder="At least 6 characters"></div><button class="primary-btn full" id="authSubmit">Sign in</button></form><p class="switch-auth" id="authSwitch">New here? <button> Create an account</button></p><p class="form-message" id="authMessage"></p></div>
+  <div class="modal" id="checkoutModal"><button class="icon-btn modal-close" data-close>×</button><span class="eyebrow">ALMOST YOURS</span><h2>Delivery details</h2><form id="checkoutForm"><div class="field"><label>Delivery address</label><textarea name="address" required placeholder="House / street / city / PIN code"></textarea></div><div class="field"><label>Phone number</label><input name="phone" required pattern="[0-9+() -]{8,16}" placeholder="Your contact number"></div><div class="payment-note">Payment method <strong>Cash on Delivery</strong></div><button class="primary-btn full">Place order</button></form><p class="form-message" id="checkoutMessage"></p></div>
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body></html>
